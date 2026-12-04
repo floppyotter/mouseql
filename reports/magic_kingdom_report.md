@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **21966**
+- Observations: **22002**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 3, 2026 at 1:09 PM ET**
+- Latest observation: **December 4, 2026 at 4:40 AM ET**
 
 ## Best Overall Time
 
