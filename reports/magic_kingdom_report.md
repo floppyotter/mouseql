@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **22794**
+- Observations: **22830**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 15, 2026 at 12:08 AM ET**
+- Latest observation: **December 15, 2026 at 8:12 PM ET**
 
 ## Best Overall Time
 
@@ -22,15 +22,15 @@ Observations during this hour: **2**
 
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
-| TRON Lightcycle / Run | 54.1 min | 415 |
-| Seven Dwarfs Mine Train | 41.3 min | 401 |
-| Jingle Cruise | 40.6 min | 78 |
-| Peter Pan's Flight | 36.3 min | 417 |
-| Buzz Lightyear’s Space Ranger Spin | 29.5 min | 415 |
-| Big Thunder Mountain Railroad | 28.4 min | 382 |
-| Space Mountain | 27.1 min | 418 |
-| The Many Adventures of Winnie the Pooh | 26.7 min | 398 |
-| Tiana's Bayou Adventure | 26.3 min | 311 |
+| TRON Lightcycle / Run | 54.1 min | 416 |
+| Seven Dwarfs Mine Train | 41.2 min | 402 |
+| Jingle Cruise | 40.6 min | 79 |
+| Peter Pan's Flight | 36.2 min | 418 |
+| Buzz Lightyear’s Space Ranger Spin | 29.4 min | 416 |
+| Big Thunder Mountain Railroad | 28.3 min | 383 |
+| Space Mountain | 27.0 min | 419 |
+| The Many Adventures of Winnie the Pooh | 26.7 min | 399 |
+| Tiana's Bayou Adventure | 26.3 min | 312 |
 | Jungle Cruise | 26.1 min | 326 |
 
 
@@ -60,7 +60,7 @@ Because the dataset is still growing, results based on only a few observations s
 | Prince Charming Regal Carrousel | 7 AM | 5.0 min | 5 |
 | Seven Dwarfs Mine Train | 12 AM | 15.0 min | 2 |
 | Space Mountain | 10 PM | 7.5 min | 10 |
-| Swiss Family Treehouse | 8 PM | 4.8 min | 27 |
+| Swiss Family Treehouse | 8 PM | 4.8 min | 28 |
 | TRON Lightcycle / Run | 8 AM | 27.0 min | 5 |
 | The Barnstormer | 7 AM | 5.0 min | 4 |
 | The Hall of Presidents | 9 AM | 15.0 min | 7 |
