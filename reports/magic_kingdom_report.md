@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **23118**
+- Observations: **23154**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 18, 2026 at 1:35 AM ET**
+- Latest observation: **December 18, 2026 at 8:53 AM ET**
 
 ## Best Overall Time
 
@@ -22,13 +22,13 @@ Observations during this hour: **2**
 
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
-| TRON Lightcycle / Run | 54.2 min | 421 |
+| TRON Lightcycle / Run | 54.1 min | 422 |
 | Seven Dwarfs Mine Train | 41.3 min | 407 |
-| Jingle Cruise | 40.8 min | 84 |
-| Peter Pan's Flight | 36.3 min | 423 |
-| Buzz Lightyear’s Space Ranger Spin | 29.5 min | 421 |
-| Big Thunder Mountain Railroad | 28.5 min | 387 |
-| Space Mountain | 27.1 min | 424 |
+| Jingle Cruise | 40.6 min | 85 |
+| Peter Pan's Flight | 36.3 min | 424 |
+| Buzz Lightyear’s Space Ranger Spin | 29.5 min | 422 |
+| Big Thunder Mountain Railroad | 28.4 min | 388 |
+| Space Mountain | 27.1 min | 425 |
 | The Many Adventures of Winnie the Pooh | 26.8 min | 404 |
 | Jungle Cruise | 26.1 min | 326 |
 | Tiana's Bayou Adventure | 26.0 min | 316 |
@@ -44,7 +44,7 @@ Because the dataset is still growing, results based on only a few observations s
 |---|---:|---:|---:|
 | "it's a small world" | 11 PM | 4.0 min | 10 |
 | Astro Orbiter | 3 AM | 0.0 min | 1 |
-| Big Thunder Mountain Railroad | 8 AM | 6.7 min | 6 |
+| Big Thunder Mountain Railroad | 8 AM | 6.4 min | 7 |
 | Buzz Lightyear’s Space Ranger Spin | 7 AM | 5.0 min | 6 |
 | Country Bear Musical Jamboree | 11 AM | 9.3 min | 22 |
 | Dumbo the Flying Elephant | 7 AM | 5.0 min | 6 |
@@ -61,7 +61,7 @@ Because the dataset is still growing, results based on only a few observations s
 | Seven Dwarfs Mine Train | 12 AM | 15.0 min | 2 |
 | Space Mountain | 10 PM | 7.5 min | 10 |
 | Swiss Family Treehouse | 8 PM | 4.8 min | 28 |
-| TRON Lightcycle / Run | 8 AM | 27.0 min | 5 |
+| TRON Lightcycle / Run | 8 AM | 28.3 min | 6 |
 | The Barnstormer | 7 AM | 5.0 min | 4 |
 | The Hall of Presidents | 9 AM | 15.0 min | 7 |
 | The Magic Carpets of Aladdin | 10 PM | 5.0 min | 11 |
