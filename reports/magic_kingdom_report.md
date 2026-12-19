@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **23298**
+- Observations: **23334**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 19, 2026 at 2:56 AM ET**
+- Latest observation: **December 19, 2026 at 9:10 AM ET**
 
 ## Best Overall Time
 
@@ -23,13 +23,13 @@ Observations during this hour: **2**
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
 | TRON Lightcycle / Run | 54.1 min | 425 |
-| Seven Dwarfs Mine Train | 41.4 min | 410 |
-| Jingle Cruise | 40.9 min | 88 |
+| Seven Dwarfs Mine Train | 41.4 min | 411 |
+| Jingle Cruise | 40.9 min | 89 |
 | Peter Pan's Flight | 36.2 min | 427 |
-| Buzz Lightyear’s Space Ranger Spin | 29.5 min | 425 |
-| Big Thunder Mountain Railroad | 28.4 min | 390 |
-| Space Mountain | 27.2 min | 428 |
-| The Many Adventures of Winnie the Pooh | 26.8 min | 406 |
+| Buzz Lightyear’s Space Ranger Spin | 29.5 min | 426 |
+| Big Thunder Mountain Railroad | 28.4 min | 391 |
+| Space Mountain | 27.2 min | 429 |
+| The Many Adventures of Winnie the Pooh | 26.8 min | 407 |
 | Jungle Cruise | 26.1 min | 326 |
 | Tiana's Bayou Adventure | 25.8 min | 319 |
 
@@ -49,8 +49,8 @@ Because the dataset is still growing, results based on only a few observations s
 | Country Bear Musical Jamboree | 11 AM | 9.3 min | 22 |
 | Dumbo the Flying Elephant | 7 AM | 5.0 min | 6 |
 | Enchanted Tales with Belle | 9 AM | 10.8 min | 6 |
-| Haunted Mansion | 9 AM | 12.8 min | 26 |
-| Jingle Cruise | 9 AM | 15.0 min | 2 |
+| Haunted Mansion | 9 AM | 12.8 min | 27 |
+| Jingle Cruise | 11 PM | 15.0 min | 2 |
 | Jungle Cruise | 12 AM | 5.0 min | 1 |
 | Mad Tea Party | 7 AM | 5.0 min | 5 |
 | Mickey's PhilharMagic | 11 PM | 8.3 min | 3 |
@@ -63,7 +63,7 @@ Because the dataset is still growing, results based on only a few observations s
 | Swiss Family Treehouse | 8 PM | 4.8 min | 28 |
 | TRON Lightcycle / Run | 8 AM | 28.3 min | 6 |
 | The Barnstormer | 7 AM | 5.0 min | 4 |
-| The Hall of Presidents | 9 AM | 15.0 min | 7 |
+| The Hall of Presidents | 9 AM | 15.0 min | 8 |
 | The Magic Carpets of Aladdin | 10 PM | 5.0 min | 11 |
 | The Many Adventures of Winnie the Pooh | 12 AM | 5.0 min | 2 |
 | Tiana's Bayou Adventure | 8 AM | 5.8 min | 6 |
