@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **23478**
+- Observations: **23514**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 20, 2026 at 1:20 AM ET**
+- Latest observation: **December 20, 2026 at 8:19 AM ET**
 
 ## Best Overall Time
 
@@ -22,16 +22,16 @@ Observations during this hour: **2**
 
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
-| TRON Lightcycle / Run | 54.4 min | 428 |
-| Seven Dwarfs Mine Train | 41.6 min | 414 |
-| Jingle Cruise | 41.1 min | 92 |
-| Peter Pan's Flight | 36.3 min | 430 |
-| Buzz Lightyear’s Space Ranger Spin | 29.6 min | 429 |
+| TRON Lightcycle / Run | 54.4 min | 429 |
+| Seven Dwarfs Mine Train | 41.6 min | 415 |
+| Jingle Cruise | 40.8 min | 93 |
+| Peter Pan's Flight | 36.3 min | 431 |
+| Buzz Lightyear’s Space Ranger Spin | 29.6 min | 430 |
 | Big Thunder Mountain Railroad | 28.5 min | 394 |
-| Space Mountain | 27.4 min | 432 |
-| The Many Adventures of Winnie the Pooh | 26.9 min | 409 |
+| Space Mountain | 27.4 min | 433 |
+| The Many Adventures of Winnie the Pooh | 26.9 min | 410 |
 | Jungle Cruise | 26.1 min | 326 |
-| Tiana's Bayou Adventure | 25.8 min | 322 |
+| Tiana's Bayou Adventure | 25.8 min | 323 |
 
 
 ## Best Time for Each Attraction
@@ -61,12 +61,12 @@ Because the dataset is still growing, results based on only a few observations s
 | Seven Dwarfs Mine Train | 12 AM | 15.0 min | 2 |
 | Space Mountain | 10 PM | 7.5 min | 10 |
 | Swiss Family Treehouse | 8 PM | 4.8 min | 28 |
-| TRON Lightcycle / Run | 8 AM | 28.3 min | 6 |
+| TRON Lightcycle / Run | 8 AM | 31.4 min | 7 |
 | The Barnstormer | 7 AM | 5.0 min | 4 |
 | The Hall of Presidents | 9 AM | 15.0 min | 8 |
 | The Magic Carpets of Aladdin | 10 PM | 5.0 min | 11 |
 | The Many Adventures of Winnie the Pooh | 12 AM | 5.0 min | 2 |
-| Tiana's Bayou Adventure | 8 AM | 5.8 min | 6 |
+| Tiana's Bayou Adventure | 8 AM | 5.7 min | 7 |
 | Tomorrowland Speedway | 7 AM | 5.0 min | 5 |
 | Tomorrowland Transit Authority PeopleMover | 3 AM | 0.0 min | 1 |
 | Under the Sea - Journey of The Little Mermaid | 10 PM | 5.0 min | 11 |
