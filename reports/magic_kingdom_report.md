@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **23982**
+- Observations: **24018**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 23, 2026 at 5:56 PM ET**
+- Latest observation: **December 23, 2026 at 10:14 PM ET**
 
 ## Best Overall Time
 
@@ -22,16 +22,16 @@ Observations during this hour: **2**
 
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
-| TRON Lightcycle / Run | 55.0 min | 439 |
-| Seven Dwarfs Mine Train | 41.9 min | 424 |
-| Jingle Cruise | 40.9 min | 103 |
-| Peter Pan's Flight | 36.4 min | 441 |
-| Buzz Lightyear’s Space Ranger Spin | 29.7 min | 440 |
-| Big Thunder Mountain Railroad | 28.8 min | 404 |
-| Space Mountain | 27.6 min | 439 |
-| The Many Adventures of Winnie the Pooh | 26.9 min | 420 |
-| Tiana's Bayou Adventure | 26.1 min | 333 |
+| TRON Lightcycle / Run | 55.0 min | 440 |
+| Seven Dwarfs Mine Train | 41.9 min | 425 |
+| Jingle Cruise | 40.6 min | 104 |
+| Peter Pan's Flight | 36.4 min | 442 |
+| Buzz Lightyear’s Space Ranger Spin | 29.6 min | 441 |
+| Big Thunder Mountain Railroad | 28.8 min | 405 |
+| Space Mountain | 27.6 min | 440 |
+| The Many Adventures of Winnie the Pooh | 26.8 min | 421 |
 | Jungle Cruise | 26.1 min | 326 |
+| Tiana's Bayou Adventure | 26.0 min | 334 |
 
 
 ## Best Time for Each Attraction
@@ -56,20 +56,20 @@ Because the dataset is still growing, results based on only a few observations s
 | Mickey's PhilharMagic | 11 PM | 8.3 min | 3 |
 | Monsters, Inc. Laugh Floor | 2 PM | 9.8 min | 28 |
 | Peter Pan's Flight | 12 AM | 5.0 min | 2 |
-| Pirates of the Caribbean | 10 PM | 5.0 min | 11 |
+| Pirates of the Caribbean | 10 PM | 5.0 min | 12 |
 | Prince Charming Regal Carrousel | 7 AM | 5.0 min | 5 |
 | Seven Dwarfs Mine Train | 12 AM | 15.0 min | 2 |
-| Space Mountain | 10 PM | 7.5 min | 10 |
+| Space Mountain | 12 AM | 7.5 min | 2 |
 | Swiss Family Treehouse | 8 PM | 4.8 min | 29 |
 | TRON Lightcycle / Run | 8 AM | 31.4 min | 7 |
 | The Barnstormer | 7 AM | 5.0 min | 4 |
 | The Hall of Presidents | 9 AM | 15.0 min | 8 |
-| The Magic Carpets of Aladdin | 10 PM | 5.0 min | 11 |
+| The Magic Carpets of Aladdin | 10 PM | 5.0 min | 12 |
 | The Many Adventures of Winnie the Pooh | 12 AM | 5.0 min | 2 |
 | Tiana's Bayou Adventure | 8 AM | 5.7 min | 7 |
 | Tomorrowland Speedway | 7 AM | 5.0 min | 5 |
 | Tomorrowland Transit Authority PeopleMover | 3 AM | 0.0 min | 1 |
-| Under the Sea - Journey of The Little Mermaid | 10 PM | 5.0 min | 11 |
+| Under the Sea - Journey of The Little Mermaid | 10 PM | 5.0 min | 12 |
 | Walt Disney World Railroad - Fantasyland | 8 PM | 15.0 min | 3 |
 | Walt Disney World Railroad - Main Street, U.S.A. | 8 PM | 15.0 min | 3 |
 | Walt Disney's Enchanted Tiki Room | 2 PM | 9.4 min | 27 |
