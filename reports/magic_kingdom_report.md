@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **24198**
+- Observations: **24234**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 25, 2026 at 5:33 AM ET**
+- Latest observation: **December 25, 2026 at 12:45 PM ET**
 
 ## Best Overall Time
 
@@ -22,16 +22,16 @@ Observations during this hour: **2**
 
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
-| TRON Lightcycle / Run | 55.0 min | 443 |
+| TRON Lightcycle / Run | 55.0 min | 444 |
 | Seven Dwarfs Mine Train | 41.8 min | 428 |
-| Jingle Cruise | 40.0 min | 107 |
-| Peter Pan's Flight | 36.4 min | 445 |
-| Buzz Lightyear’s Space Ranger Spin | 29.6 min | 444 |
-| Big Thunder Mountain Railroad | 28.7 min | 408 |
-| Space Mountain | 27.6 min | 442 |
+| Jingle Cruise | 40.0 min | 108 |
+| Peter Pan's Flight | 36.4 min | 446 |
+| Buzz Lightyear’s Space Ranger Spin | 29.6 min | 445 |
+| Big Thunder Mountain Railroad | 28.7 min | 409 |
+| Space Mountain | 27.6 min | 443 |
 | The Many Adventures of Winnie the Pooh | 26.8 min | 424 |
 | Jungle Cruise | 26.1 min | 326 |
-| Tiana's Bayou Adventure | 25.9 min | 337 |
+| Tiana's Bayou Adventure | 25.9 min | 338 |
 
 
 ## Best Time for Each Attraction
