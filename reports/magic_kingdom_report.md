@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **24630**
+- Observations: **24666**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 28, 2026 at 3:06 AM ET**
+- Latest observation: **December 28, 2026 at 2:01 PM ET**
 
 ## Best Overall Time
 
@@ -22,16 +22,16 @@ Observations during this hour: **2**
 
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
-| TRON Lightcycle / Run | 55.5 min | 452 |
-| Seven Dwarfs Mine Train | 42.1 min | 436 |
-| Jingle Cruise | 40.0 min | 116 |
-| Peter Pan's Flight | 36.5 min | 454 |
-| Buzz Lightyear’s Space Ranger Spin | 29.8 min | 453 |
-| Big Thunder Mountain Railroad | 28.8 min | 415 |
-| Space Mountain | 27.8 min | 450 |
-| The Many Adventures of Winnie the Pooh | 26.9 min | 430 |
+| TRON Lightcycle / Run | 55.6 min | 453 |
+| Seven Dwarfs Mine Train | 42.2 min | 437 |
+| Jingle Cruise | 40.2 min | 117 |
+| Peter Pan's Flight | 36.5 min | 455 |
+| Buzz Lightyear’s Space Ranger Spin | 29.9 min | 454 |
+| Big Thunder Mountain Railroad | 28.9 min | 416 |
+| Space Mountain | 27.9 min | 451 |
+| The Many Adventures of Winnie the Pooh | 27.0 min | 431 |
 | Jungle Cruise | 26.1 min | 326 |
-| Tiana's Bayou Adventure | 25.7 min | 346 |
+| Tiana's Bayou Adventure | 25.9 min | 347 |
 
 
 ## Best Time for Each Attraction
@@ -54,7 +54,7 @@ Because the dataset is still growing, results based on only a few observations s
 | Jungle Cruise | 12 AM | 5.0 min | 1 |
 | Mad Tea Party | 7 AM | 5.0 min | 5 |
 | Mickey's PhilharMagic | 11 PM | 8.3 min | 3 |
-| Monsters, Inc. Laugh Floor | 2 PM | 9.8 min | 28 |
+| Monsters, Inc. Laugh Floor | 7 PM | 10.0 min | 22 |
 | Peter Pan's Flight | 12 AM | 5.0 min | 2 |
 | Pirates of the Caribbean | 10 PM | 5.0 min | 14 |
 | Prince Charming Regal Carrousel | 7 AM | 5.0 min | 5 |
@@ -72,7 +72,7 @@ Because the dataset is still growing, results based on only a few observations s
 | Under the Sea - Journey of The Little Mermaid | 10 PM | 5.0 min | 14 |
 | Walt Disney World Railroad - Fantasyland | 8 PM | 15.0 min | 3 |
 | Walt Disney World Railroad - Main Street, U.S.A. | 8 PM | 15.0 min | 3 |
-| Walt Disney's Enchanted Tiki Room | 2 PM | 9.4 min | 27 |
+| Walt Disney's Enchanted Tiki Room | 2 PM | 9.5 min | 28 |
 
 
 ---
