@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **24846**
+- Observations: **24882**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 30, 2026 at 2:54 AM ET**
+- Latest observation: **December 30, 2026 at 11:05 AM ET**
 
 ## Best Overall Time
 
@@ -22,16 +22,16 @@ Observations during this hour: **2**
 
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
-| TRON Lightcycle / Run | 56.1 min | 456 |
-| Seven Dwarfs Mine Train | 42.3 min | 440 |
-| Jingle Cruise | 40.1 min | 120 |
-| Peter Pan's Flight | 36.7 min | 458 |
-| Buzz Lightyear’s Space Ranger Spin | 30.0 min | 457 |
-| Big Thunder Mountain Railroad | 29.0 min | 419 |
-| Space Mountain | 28.1 min | 454 |
+| TRON Lightcycle / Run | 56.2 min | 457 |
+| Seven Dwarfs Mine Train | 42.4 min | 441 |
+| Jingle Cruise | 40.2 min | 121 |
+| Peter Pan's Flight | 36.7 min | 459 |
+| Buzz Lightyear’s Space Ranger Spin | 30.1 min | 458 |
+| Big Thunder Mountain Railroad | 29.0 min | 420 |
+| Space Mountain | 28.3 min | 455 |
 | The Many Adventures of Winnie the Pooh | 27.1 min | 434 |
 | Jungle Cruise | 26.1 min | 326 |
-| Tiana's Bayou Adventure | 25.8 min | 350 |
+| Tiana's Bayou Adventure | 25.7 min | 351 |
 
 
 ## Best Time for Each Attraction
@@ -46,7 +46,7 @@ Because the dataset is still growing, results based on only a few observations s
 | Astro Orbiter | 3 AM | 0.0 min | 1 |
 | Big Thunder Mountain Railroad | 8 AM | 6.4 min | 7 |
 | Buzz Lightyear’s Space Ranger Spin | 7 AM | 5.0 min | 6 |
-| Country Bear Musical Jamboree | 11 AM | 9.4 min | 24 |
+| Country Bear Musical Jamboree | 11 AM | 9.4 min | 25 |
 | Dumbo the Flying Elephant | 7 AM | 5.0 min | 6 |
 | Enchanted Tales with Belle | 9 AM | 10.8 min | 6 |
 | Haunted Mansion | 9 AM | 12.8 min | 27 |
