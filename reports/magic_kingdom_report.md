@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **25026**
+- Observations: **25062**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **December 31, 2026 at 1:45 PM ET**
+- Latest observation: **December 31, 2026 at 7:35 PM ET**
 
 ## Best Overall Time
 
@@ -22,16 +22,16 @@ Observations during this hour: **2**
 
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
-| TRON Lightcycle / Run | 56.7 min | 460 |
-| Seven Dwarfs Mine Train | 42.6 min | 444 |
-| Jingle Cruise | 40.2 min | 124 |
-| Peter Pan's Flight | 36.9 min | 462 |
-| Buzz Lightyear’s Space Ranger Spin | 30.2 min | 461 |
-| Big Thunder Mountain Railroad | 29.1 min | 423 |
-| Space Mountain | 28.5 min | 458 |
-| The Many Adventures of Winnie the Pooh | 27.2 min | 436 |
+| TRON Lightcycle / Run | 56.9 min | 461 |
+| Seven Dwarfs Mine Train | 42.7 min | 445 |
+| Jingle Cruise | 40.4 min | 125 |
+| Peter Pan's Flight | 37.0 min | 463 |
+| Buzz Lightyear’s Space Ranger Spin | 30.3 min | 462 |
+| Big Thunder Mountain Railroad | 29.2 min | 424 |
+| Space Mountain | 28.6 min | 459 |
+| The Many Adventures of Winnie the Pooh | 27.2 min | 437 |
 | Jungle Cruise | 26.1 min | 326 |
-| Tiana's Bayou Adventure | 25.8 min | 354 |
+| Tiana's Bayou Adventure | 25.8 min | 355 |
 
 
 ## Best Time for Each Attraction
@@ -54,7 +54,7 @@ Because the dataset is still growing, results based on only a few observations s
 | Jungle Cruise | 12 AM | 5.0 min | 1 |
 | Mad Tea Party | 7 AM | 5.0 min | 5 |
 | Mickey's PhilharMagic | 11 PM | 8.3 min | 3 |
-| Monsters, Inc. Laugh Floor | 7 PM | 10.0 min | 23 |
+| Monsters, Inc. Laugh Floor | 7 PM | 10.0 min | 24 |
 | Peter Pan's Flight | 12 AM | 5.0 min | 2 |
 | Pirates of the Caribbean | 10 PM | 5.0 min | 14 |
 | Prince Charming Regal Carrousel | 7 AM | 5.0 min | 5 |
