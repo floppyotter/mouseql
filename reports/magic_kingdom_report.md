@@ -4,10 +4,10 @@ Generated automatically from the MOUSEQL wait-time dataset.
 
 ## Dataset
 
-- Observations: **25242**
+- Observations: **25278**
 - Attractions: **38**
 - First observation: **August 17, 2026 at 5:55 PM ET**
-- Latest observation: **January 2, 2027 at 9:28 AM ET**
+- Latest observation: **January 2, 2027 at 2:59 PM ET**
 
 ## Best Overall Time
 
@@ -22,16 +22,16 @@ Observations during this hour: **2**
 
 | Attraction | Average Wait | Observations |
 |---|---:|---:|
-| TRON Lightcycle / Run | 57.2 min | 464 |
-| Seven Dwarfs Mine Train | 42.7 min | 447 |
-| Jingle Cruise | 40.2 min | 128 |
+| TRON Lightcycle / Run | 57.3 min | 465 |
+| Seven Dwarfs Mine Train | 42.8 min | 448 |
+| Jingle Cruise | 40.2 min | 129 |
 | Peter Pan's Flight | 37.0 min | 464 |
-| Buzz Lightyear’s Space Ranger Spin | 30.3 min | 465 |
-| Big Thunder Mountain Railroad | 29.2 min | 427 |
-| Space Mountain | 28.6 min | 461 |
-| The Many Adventures of Winnie the Pooh | 27.3 min | 439 |
+| Buzz Lightyear’s Space Ranger Spin | 30.4 min | 466 |
+| Big Thunder Mountain Railroad | 29.2 min | 428 |
+| Space Mountain | 28.7 min | 462 |
+| The Many Adventures of Winnie the Pooh | 27.3 min | 440 |
 | Jungle Cruise | 26.1 min | 326 |
-| Tiana's Bayou Adventure | 25.8 min | 358 |
+| Tiana's Bayou Adventure | 25.8 min | 359 |
 
 
 ## Best Time for Each Attraction
@@ -72,7 +72,7 @@ Because the dataset is still growing, results based on only a few observations s
 | Under the Sea - Journey of The Little Mermaid | 10 PM | 5.0 min | 14 |
 | Walt Disney World Railroad - Fantasyland | 8 PM | 15.0 min | 3 |
 | Walt Disney World Railroad - Main Street, U.S.A. | 8 PM | 15.0 min | 3 |
-| Walt Disney's Enchanted Tiki Room | 2 PM | 9.5 min | 28 |
+| Walt Disney's Enchanted Tiki Room | 2 PM | 9.5 min | 29 |
 
 
 ---
